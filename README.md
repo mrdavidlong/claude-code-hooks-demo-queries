@@ -1,0 +1,1 @@
+This is to demonstrate creating and using hooks for Claude Code
